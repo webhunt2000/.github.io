@@ -3,3 +3,19 @@
             <th>統一編號</th>
             <td>37567267</td>
           </tr>
+<!-- 模組六：置於 </main> 結束前之網頁底部合規 Google 評價導流區塊 -->
+    <section id="reviews">
+      <h2>Google 商家真實顧客評價</h2>
+      <p>
+        為確保評價透明、即時且未經人工篩選，本店不於網頁內擷取或過濾特定星等。歡迎直接前往 Google 地圖查閱歷來消費者的完整公開評分與留言，也歡迎到店採購後留下您的真實建議。
+      </p>
+      <div class="cta-bar">
+        <!-- 日後於 Google 商家後台取得專屬「邀請評論」短網址後，可直接替換下方連結 -->
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%8F%E9%81%94%E9%A3%9F%E5%93%81%E6%9D%90%E6%96%99%E8%A1%8C+701%E8%87%BA%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E5%AD%B8%E8%B7%AF170%E8%99%9F" target="_blank" rel="noopener noreferrer">
+          前往 Google 地圖查看全部真實評價
+        </a>
+        <a class="btn btn-outline" href="tel:+886-6-2607771">
+          大宗批發與庫存洽詢：06-2607771
+        </a>
+      </div>
+    </section>
