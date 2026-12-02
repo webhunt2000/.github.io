@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>宏達食品材料行｜臺南東區崇學路食品材料、免洗批發門市</title>
-  <meta name="description" content="宏達食品材料行（商工登記：宏達商行）位於701臺南市東區崇信里崇學路170號，專營食品材料與免洗批發。電話06-2607771，週一至週五07:30-19:00、週六09:00-17:00營業，週日公休。" />
+  <meta name="description" content="宏達食品材料行（宏達商行，統編37567267）位於701臺南市東區崇信里崇學路170號，專營食品材料與免洗批發，開立統一發票、僅收現金。電話06-2607771，週一至五07:30-19:00、週六09:00-17:00，週日休。" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://webhunt2000.github.io/.github.io/" />
 
-  <!-- Open Graph 社群轉貼預覽（日後上傳實景圖後，取消 og:image 註解並填入真實圖片網址） -->
+  <!-- Open Graph 社群預覽（日後上傳實景圖後，取消 og:image 註解並填入真實完整圖片網址） -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_TW" />
   <meta property="og:site_name" content="宏達食品材料行" />
   <meta property="og:title" content="宏達食品材料行｜臺南東區崇學路食品材料、免洗批發" />
-  <meta property="og:description" content="位於臺南市東區崇信里崇學路170號，提供食品材料與免洗批發採購。聯絡電話：06-2607771。" />
+  <meta property="og:description" content="位於701臺南市東區崇信里崇學路170號（統編37567267），專營食品材料與免洗批發，開立統一發票、僅收現金。聯絡電話：06-2607771。" />
   <meta property="og:url" content="https://webhunt2000.github.io/.github.io/" />
   <!-- <meta property="og:image" content="https://webhunt2000.github.io/.github.io/images/store-front.webp" /> -->
 
-  <!-- 純內嵌極速樣式：零外部資源阻塞，確保行動端優異 LCP 與防 CLS 版面穩定 -->
+  <!-- 純內嵌極速樣式：零外部檔案阻塞、支援行動端表格防破版與固定比例防 CLS 跳動 -->
   <style>
     :root {
       --primary: #8b3a1a;
@@ -29,6 +29,7 @@
       --border: #e5ded5;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
@@ -43,7 +44,7 @@
       padding: 2.5rem 1.25rem;
     }
     .container {
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
       padding: 0 1.25rem;
     }
@@ -70,13 +71,14 @@
       padding: 0.75rem 0;
       display: flex;
       flex-wrap: wrap;
-      gap: 1.25rem;
+      gap: 1.15rem;
     }
     nav a {
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
     }
+    nav a:hover { text-decoration: underline; }
     main { padding: 2rem 0 3.5rem; }
     section {
       background: var(--card);
@@ -84,6 +86,7 @@
       border-radius: 10px;
       padding: 1.75rem;
       margin-bottom: 1.5rem;
+      scroll-margin-top: 4.5rem;
     }
     h2 {
       margin-top: 0;
@@ -92,6 +95,11 @@
       border-left: 4px solid var(--primary);
       padding-left: 0.75rem;
     }
+    .sub-heading {
+      margin: 1.4rem 0 0.5rem;
+      font-size: 1.12rem;
+      color: var(--primary-dark);
+    }
     .summary-box {
       background: #fdf4ee;
       border: 1px solid #eccbb6;
@@ -99,10 +107,15 @@
       padding: 1.15rem 1.25rem;
       margin-bottom: 1.25rem;
     }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 0.75rem;
+      margin-top: 0.5rem;
     }
     th, td {
       border: 1px solid var(--border);
@@ -110,18 +123,26 @@
       text-align: left;
       vertical-align: top;
     }
-    th {
+    thead th {
+      background: #f5efe8;
+      font-weight: 700;
+    }
+    .info-table th {
       background: #f5efe8;
       width: 28%;
       font-weight: 700;
     }
+    .product-table { min-width: 540px; }
+    .product-table th:nth-child(1) { width: 24%; }
+    .product-table th:nth-child(2) { width: 52%; }
+    .product-table th:nth-child(3) { width: 24%; }
     .photo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 1rem;
       margin-top: 1rem;
     }
-    /* 預留固定 4:3 容器：日後替換實拍照片時可徹底避免 CLS 版面跳動 */
+    /* 預留固定 4:3 空間：未來替換實拍照片時可徹底避免 CLS 版面跳動 */
     .photo-slot {
       aspect-ratio: 4 / 3;
       background: #f0ebe3;
@@ -143,6 +164,7 @@
       display: block;
     }
     .faq-item { margin-bottom: 1.15rem; }
+    .faq-item:last-child { margin-bottom: 0; }
     .faq-item h3 {
       margin: 0 0 0.35rem;
       font-size: 1.08rem;
@@ -164,11 +186,13 @@
       background: var(--primary);
       color: #ffffff;
     }
+    .btn:hover { background: var(--primary-dark); }
     .btn-outline {
       background: #ffffff;
       color: var(--primary);
       border: 1.5px solid var(--primary);
     }
+    .btn-outline:hover { background: #fdf4ee; }
     footer {
       border-top: 1px solid var(--border);
       padding: 1.5rem 0;
@@ -176,13 +200,14 @@
       font-size: 0.9rem;
       text-align: center;
     }
+    footer p { margin: 0.25rem 0; }
     @media (max-width: 600px) {
       section { padding: 1.25rem; }
-      th { width: 34%; }
+      .info-table th { width: 34%; }
     }
   </style>
 
-  <!-- Google LocalBusiness 結構化資料（100% 合法 JSON-LD；所有欄位均與頁面核實文字一致） -->
+  <!-- Google LocalBusiness 結構化資料（已加入 geo 精確經緯度與 paymentAccepted 純現金標記） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -191,7 +216,7 @@
     "name": "宏達食品材料行",
     "alternateName": "宏達商行",
     "taxID": "37567267",
-    "description": "位於臺南市東區崇信里崇學路170號，專營食品材料與免洗批發服務，供應臺南東區家庭與餐飲業者採購需求。",
+    "description": "位於臺南市東區崇信里崇學路170號，專營食品材料與免洗批發服務，供應臺南東區家庭與餐飲業者採購需求。依法開立統一發票，現場僅接受現金付款。",
     "url": "https://webhunt2000.github.io/.github.io/",
     "telephone": "+886-6-2607771",
     "address": {
@@ -201,6 +226,11 @@
       "addressRegion": "臺南市",
       "postalCode": "701",
       "addressCountry": "TW"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 22.981569,
+      "longitude": 120.224997
     },
     "areaServed": {
       "@type": "AdministrativeArea",
@@ -226,7 +256,8 @@
         "closes": "17:00"
       }
     ],
-    "currenciesAccepted": "TWD"
+    "currenciesAccepted": "TWD",
+    "paymentAccepted": "Cash"
   }
   </script>
 </head>
@@ -234,7 +265,7 @@
   <header>
     <div class="container">
       <h1>宏達食品材料行</h1>
-      <p class="subtitle">臺南市東區崇信里崇學路170號｜食品材料・免洗批發（商工登記：宏達商行）</p>
+      <p class="subtitle">臺南市東區崇信里崇學路170號｜食品材料・免洗批發（商工登記：宏達商行｜統編：37567267）</p>
     </div>
   </header>
 
@@ -246,6 +277,7 @@
         <li><a href="#gallery">門市實景</a></li>
         <li><a href="#faq">採購問答</a></li>
         <li><a href="#contact">營業時間與聯絡</a></li>
+        <li><a href="#reviews">顧客評價</a></li>
       </ul>
     </div>
   </nav>
@@ -255,44 +287,100 @@
     <section id="about">
       <h2>臺南東區崇學路食品材料與免洗批發門市</h2>
       <div class="summary-box">
-        <strong>快速確認：</strong>宏達食品材料行（商工登記名稱：宏達商行）現址位於<strong>701 臺南市東區崇信里崇學路170號</strong>，聯絡電話 <strong>06-2607771</strong>。專營<strong>食品材料</strong>與<strong>免洗批發</strong>，週一至週五 07:30–19:00、週六 09:00–17:00 營業，週日公休。
+        <strong>快速確認：</strong>宏達食品材料行（商工登記名稱：宏達商行｜統一編號：<strong>37567267</strong>）現址位於<strong>701 臺南市東區崇信里崇學路170號</strong>，聯絡電話 <strong>06-2607771</strong>。主營<strong>食品材料</strong>與<strong>免洗批發</strong>，週一至週五 07:30–19:00、週六 09:00–17:00 營業，週日公休；本店<strong>依法開立統一發票</strong>，現場結帳<strong>僅接受現金付款</strong>。
       </div>
       <p>
-        本店自崇學路原址遷至 170 號現址服務，沿用原聯絡電話 06-2607771。平日清晨 07:30 即開門營業至晚間 19:00，方便臺南東區餐飲店家、小吃攤商於備料尖峰前補齊食材與免洗耗材，亦歡迎一般消費者於營業時間內至門市選購。
+        本店自崇學路原址遷至 170 號現址服務，沿用原聯絡電話 06-2607771。平日清晨 07:30 即開門營業至晚間 19:00，方便臺南東區餐飲店家、小吃攤商於早市與備料尖峰前補齊食品材料與免洗批發耗材，亦歡迎一般家庭於營業時間內至門市現場選購。
       </p>
     </section>
 
-    <!-- 模組二：純 HTML 主營項目對照表 -->
+    <!-- 模組二：長青商品分類表（不寫死品牌；上線前請刪除店內未常備販售之列） -->
     <section id="products">
-      <h2>主要販售品項</h2>
-      <p>本店核心供應兩大採購品類，實際現場庫存與大宗批發備貨需求，歡迎直接致電 <a href="tel:+886-6-2607771">06-2607771</a> 確認。</p>
-      <table>
-        <thead>
-          <tr>
-            <th>主營類別</th>
-            <th>服務範疇說明</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>食品材料</strong></td>
-            <td>提供各式日常與餐飲營業用食品材料（含登記經營之調味料、調理包、米糧及相關食品原料）現場選購。</td>
-          </tr>
-          <tr>
-            <td><strong>免洗批發</strong></td>
-            <td>提供餐飲外帶、小吃攤商、活動辦桌與店家營業所需之各式免洗耗材批發採購。</td>
-          </tr>
-        </tbody>
-      </table>
+      <h2>主要販售品項：食品材料與免洗批發</h2>
+      <p>
+        下列為日常與餐飲營業用<strong>食品材料</strong>及<strong>免洗批發</strong>常態供應之通用大類，不綁定單一廠牌。實際現場庫存、規格尺寸與大宗箱購備貨需求，歡迎於營業時間致電 <a href="tel:+886-6-2607771">06-2607771</a> 確認。
+      </p>
+
+      <h3 class="sub-heading">一、食品材料類</h3>
+      <div class="table-wrap">
+        <table class="product-table">
+          <thead>
+            <tr>
+              <th>商品分類</th>
+              <th>常見供應品項（依現場實況為準）</th>
+              <th>常見採購型態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- 若以下任一列店內未常態販售，請於上傳前整組刪除 -->
+            <tr>
+              <td><strong>調味料與烹調用油</strong></td>
+              <td>各式家用與營業用醬油、醬油膏、醋類、米酒、料理用油、香油、辣醬與常用沾醬</td>
+              <td>瓶裝零售／營業用大桶裝</td>
+            </tr>
+            <tr>
+              <td><strong>香辛料與調味粉</strong></td>
+              <td>黑白胡椒粉、五香粉、辣椒粉、鹽糖類、鮮味調味粉與小吃常用撒料醃粉</td>
+              <td>袋裝／罐裝／營業大包裝</td>
+            </tr>
+            <tr>
+              <td><strong>米糧與料理粉類</strong></td>
+              <td>白米、糯米、各式麵粉、地瓜粉、太白粉、玉米粉、酥炸粉與脆漿粉</td>
+              <td>小包裝／大袋裝</td>
+            </tr>
+            <tr>
+              <td><strong>調理包與乾貨食品</strong></td>
+              <td>即食調理包、湯底料包、麵條冬粉及常見南北乾貨配料</td>
+              <td>單包零售／整箱備貨</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-heading">二、免洗批發類</h3>
+      <div class="table-wrap">
+        <table class="product-table">
+          <thead>
+            <tr>
+              <th>商品分類</th>
+              <th>常見供應品項（依現場實況為準）</th>
+              <th>常見採購型態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- 若以下任一列店內未常態販售，請於上傳前整組刪除 -->
+            <tr>
+              <td><strong>外帶餐盒與湯碗</strong></td>
+              <td>各尺寸便當紙餐盒、紙碗、耐高溫 PP 湯碗及配套透明／防霧碗蓋</td>
+              <td>條裝零售／整箱批發</td>
+            </tr>
+            <tr>
+              <td><strong>飲品杯具與外帶耗材</strong></td>
+              <td>冷熱紙杯、透明飲料杯、杯蓋、吸管與外帶杯架提袋</td>
+              <td>條裝／整箱批發</td>
+            </tr>
+            <tr>
+              <td><strong>袋類與食品包裝</strong></td>
+              <td>各式耐熱袋、手提背心袋、防油紙袋、夾鏈袋、保鮮膜與鋁箔紙</td>
+              <td>包裝／件裝／箱裝</td>
+            </tr>
+            <tr>
+              <td><strong>免洗餐具與外場耗材</strong></td>
+              <td>免洗竹筷、湯匙、叉子、竹籤、牙籤、擦手紙與餐飲常用紙巾耗材</td>
+              <td>串裝／包／整箱批發</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <!-- 模組三：門市照片預留區（日後直接替換 img 標籤，避免版面偏移） -->
+    <!-- 模組三：門市照片預留區（未來補圖直接取消註解替換，零 CLS 版面跳動） -->
     <section id="gallery">
       <h2>門市外觀與商品實景</h2>
       <p>崇學路 170 號新址外觀與貨架實拍照片整理更新中，後續將補上門市門面與各類貨品實景供顧客參考。</p>
       <div class="photo-grid">
         <div class="photo-slot">
-          <!-- 日後補圖取消註解：
+          <!-- 日後補圖取消註解（單張建議壓縮為 150KB 以下 WebP，並同步補入上方 JSON-LD 之 image 陣列）：
           <img src="images/store-front.webp" alt="宏達食品材料行臺南市東區崇學路170號門市正面外觀與招牌" width="800" height="600" loading="lazy" decoding="async" />
           -->
           門市實景照片整理中（崇學路170號正面外觀）
@@ -317,7 +405,7 @@
       <h2>到店與採購常見問答</h2>
       <div class="faq-item">
         <h3>宏達食品材料行正確地址在哪裡？舊資料顯示的崇學路158號是同一家嗎？</h3>
-        <p>本店現址已正式遷至 <strong>701 臺南市東區崇信里崇學路170號</strong>，商工登記名稱為宏達商行，現行電話沿用 06-2607771。部分外部舊版目錄仍留存 158 號舊址，到店採購請直接導航至崇學路 170 號。</p>
+        <p>本店現址已正式遷至 <strong>701 臺南市東區崇信里崇學路170號</strong>（地理座標 22.981569, 120.224997），商工登記名稱為宏達商行（統一編號 37567267），現行電話沿用 06-2607771。部分外部舊版目錄仍留存 158 號舊址，到店採購請直接導航至崇學路 170 號。</p>
       </div>
       <div class="faq-item">
         <h3>宏達食品材料行星期六、星期日有開門嗎？</h3>
@@ -325,22 +413,34 @@
       </div>
       <div class="faq-item">
         <h3>現場主要販售哪些品項？需要大量批發免洗耗材或食材如何確認庫存？</h3>
-        <p>本店主營<strong>食品材料</strong>與<strong>免洗批發</strong>。若需確認特定規格、品項庫存或大量備貨，請於營業時間撥打 <a href="tel:+886-6-2607771">06-2607771</a> 直接洽詢門市。</p>
+        <p>本店主營<strong>食品材料</strong>與<strong>免洗批發</strong>。若需確認特定規格尺寸、品項庫存或大量箱購備貨，請於營業時間撥打 <a href="tel:+886-6-2607771">06-2607771</a> 直接洽詢門市。</p>
+      </div>
+      <div class="faq-item">
+        <h3>宏達食品材料行有開立統一發票嗎？支援哪些付款方式？</h3>
+        <p>本店（商工登記：<strong>宏達商行</strong>，統一編號 <strong>37567267</strong>）<strong>依法使用統一發票</strong>，若需於發票登打買受人統一編號報帳，請於結帳前告知門市人員。現場結帳<strong>僅接受現金付款</strong>（無提供刷卡或行動支付），到店採購前請預先備妥現金。</p>
       </div>
     </section>
 
     <!-- 模組五：標準化 NAP 聯絡資訊 -->
     <section id="contact">
       <h2>門市地址、營業時間與聯絡方式</h2>
-      <table>
+      <table class="info-table">
         <tbody>
           <tr>
             <th>店名（商工登記）</th>
             <td>宏達食品材料行（宏達商行）</td>
           </tr>
           <tr>
+            <th>統一編號</th>
+            <td>37567267</td>
+          </tr>
+          <tr>
             <th>門市地址</th>
             <td>701 臺南市東區崇信里崇學路170號</td>
+          </tr>
+          <tr>
+            <th>地理座標</th>
+            <td>22.981569, 120.224997</td>
           </tr>
           <tr>
             <th>聯絡電話</th>
@@ -355,6 +455,10 @@
             </td>
           </tr>
           <tr>
+            <th>發票與付款</th>
+            <td>使用統一發票｜僅接受現金付款</td>
+          </tr>
+          <tr>
             <th>主營項目</th>
             <td>食品材料、免洗批發</td>
           </tr>
@@ -362,11 +466,28 @@
       </table>
 
       <div class="cta-bar">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=701%E8%87%BA%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E4%BF%A1%E9%87%8C%E5%B4%87%E5%AD%B8%E8%B7%AF170%E8%99%9F" target="_blank" rel="noopener noreferrer">
-          開啟 Google 地圖導航
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=22.981569%2C120.224997" target="_blank" rel="noopener noreferrer">
+          開啟 Google 地圖精準導航
         </a>
         <a class="btn btn-outline" href="tel:+886-6-2607771">
           撥打 06-2607771
+        </a>
+      </div>
+    </section>
+
+    <!-- 模組六：網頁底部合規 Google 評價導流區塊（零違規搬運、零外部 JS 拖速） -->
+    <section id="reviews">
+      <h2>Google 商家真實顧客評價</h2>
+      <p>
+        為確保評價透明、即時且未經人工篩選，本店不於網頁內擷取或過濾特定星等。歡迎直接前往 Google 地圖查閱歷來消費者的完整公開評分與留言，也歡迎到店採購後留下您的真實建議。
+      </p>
+      <div class="cta-bar">
+        <!-- 日後於 Google 商家後台取得專屬「邀請評論」短網址（g.page/r/...）後，可直接替換下方連結 -->
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%8F%E9%81%94%E9%A3%9F%E5%93%81%E6%9D%90%E6%96%99%E8%A1%8C+701%E8%87%BA%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E5%AD%B8%E8%B7%AF170%E8%99%9F" target="_blank" rel="noopener noreferrer">
+          前往 Google 地圖查看全部真實評價
+        </a>
+        <a class="btn btn-outline" href="tel:+886-6-2607771">
+          大宗批發與庫存洽詢：06-2607771
         </a>
       </div>
     </section>
@@ -374,8 +495,11 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 宏達食品材料行（宏達商行）｜701 臺南市東區崇信里崇學路170號｜電話：06-2607771</p>
+      <p>&copy; 2026 宏達食品材料行（商工登記：宏達商行｜統一編號：37567267）</p>
+      <p>701 臺南市東區崇信里崇學路170號｜電話：06-2607771｜使用統一發票・僅收現金</p>
     </div>
   </footer>
+</body>
+</html>
 </body>
 </html>
